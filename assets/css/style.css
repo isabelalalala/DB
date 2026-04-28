@@ -460,6 +460,15 @@ body {
     overflow: hidden;
 }
 
+.btn-audience {
+    padding:8px 12px;
+    background:#2d6cdf;
+    color:#fff;
+    border-radius:6px;
+    font-size:12px;
+    text-decoration:none;
+}
+
 .btn::after {
     content: '';
     position: absolute;
