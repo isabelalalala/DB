@@ -70,6 +70,14 @@ $recentTickets = mysqli_query($conn, "
             <div class="page-title">Dashboard</div>
             <div class="page-sub">Overview of events, attendees, and tickets</div>
         </div>
+        <div style="margin-top:10px;">
+            <a href="../online-reg.php" target="_blank"
+               style="display:inline-block;padding:8px 12px;
+               background:#2d6cdf;color:#fff;border-radius:6px;
+               font-size:12px;text-decoration:none;">
+                View Audience Registration Page
+            </a>
+        </div>
     </div>
 
     <?php echo displayMessage(); ?>
